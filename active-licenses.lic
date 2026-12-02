@@ -1,14 +1,14 @@
 <License>
-  <Id>f7b5d1c1-9bb6-4832-ba6d-68e1c4c50400</Id>
+  <Id>7b52c187-e0d2-486d-9d9d-169daf87f271</Id>
   <Type>Standard</Type>
-  <Expiration>Wed, 02 Dec 2076 20:39:34 GMT</Expiration>
+  <Expiration>Wed, 02 Dec 2076 20:39:47 GMT</Expiration>
   <Customer>
     <Name>RiskView active license list</Name>
     <Email>none</Email>
   </Customer>
   <LicenseAttributes>
     <Attribute name="document_kind">riskview-active-list</Attribute>
-    <Attribute name="active_list">{"publishedUtc":"2026-12-02T20:39:34.1320124Z","licenses":{"1ae7f0b5-5cea-4f92-ab92-8b6ae7158f36":{"status":"active"},"e095704e-46f7-4c06-806f-934beb117cba":{"status":"active"},"2644c280-82cc-45db-ab23-461ef883de38":{"status":"active"},"1b64c2ad-f465-4703-8bfe-5f1f33dd3c5a":{"status":"active","expiresUtc":"2027-05-19T00:00:00Z"},"d19cecca-db52-4b8d-90da-ae8e39353d6d":{"status":"disabled"},"f854ab7e-0853-40be-96a2-3c50132ec0d3":{"status":"active"},"a4ef1e4a-b586-4b54-8c5e-606166a0d879":{"status":"active"},"e1ee608f-4cc7-4224-b4ef-3c5ebd8b7baa":{"status":"active"}}}</Attribute>
+    <Attribute name="active_list">{"publishedUtc":"2026-12-02T20:39:47.9497116Z","licenses":{"1ae7f0b5-5cea-4f92-ab92-8b6ae7158f36":{"status":"active"},"e095704e-46f7-4c06-806f-934beb117cba":{"status":"active"},"2644c280-82cc-45db-ab23-461ef883de38":{"status":"active"},"1b64c2ad-f465-4703-8bfe-5f1f33dd3c5a":{"status":"active","expiresUtc":"2027-05-19T00:00:00Z"},"d19cecca-db52-4b8d-90da-ae8e39353d6d":{"status":"disabled"},"f854ab7e-0853-40be-96a2-3c50132ec0d3":{"status":"active"},"a4ef1e4a-b586-4b54-8c5e-606166a0d879":{"status":"active"},"e1ee608f-4cc7-4224-b4ef-3c5ebd8b7baa":{"status":"active"}}}</Attribute>
   </LicenseAttributes>
-  <Signature>MEYCIQDey+HUCj+uc80R+82ulerjNZsPB8J8LlI8CD4OXBcJYgIhANQ9JU85oL4KYl/J4TyCrliVmbsjs135LCIyKqnTrKqH</Signature>
+  <Signature>MEYCIQD+x3QSNJccmdxZ/PniQeKyAb+l2OenboXze7C+nrIKrwIhAPqtS+XgTeBOY7ejzqMN+ORL0IXLnXn0t3DnseVDyeEX</Signature>
 </License>
