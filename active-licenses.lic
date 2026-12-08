@@ -1,14 +1,14 @@
 <License>
-  <Id>92b022eb-8116-4b0b-8c70-68c46fa045cc</Id>
+  <Id>550f893e-44d6-4668-bec5-da182068df0c</Id>
   <Type>Standard</Type>
-  <Expiration>Tue, 08 Dec 2076 14:52:25 GMT</Expiration>
+  <Expiration>Tue, 08 Dec 2076 14:52:52 GMT</Expiration>
   <Customer>
     <Name>RiskView active license list</Name>
     <Email>none</Email>
   </Customer>
   <LicenseAttributes>
     <Attribute name="document_kind">riskview-active-list</Attribute>
-    <Attribute name="active_list">{"publishedUtc":"2026-12-08T14:52:25.3707404Z","licenses":{"1ae7f0b5-5cea-4f92-ab92-8b6ae7158f36":{"status":"active"},"e095704e-46f7-4c06-806f-934beb117cba":{"status":"active"},"2644c280-82cc-45db-ab23-461ef883de38":{"status":"active"},"1b64c2ad-f465-4703-8bfe-5f1f33dd3c5a":{"status":"active","offlineHours":240,"expiresUtc":"2027-05-19T00:00:00Z"},"d19cecca-db52-4b8d-90da-ae8e39353d6d":{"status":"disabled"},"f854ab7e-0853-40be-96a2-3c50132ec0d3":{"status":"active"},"a4ef1e4a-b586-4b54-8c5e-606166a0d879":{"status":"active"},"e1ee608f-4cc7-4224-b4ef-3c5ebd8b7baa":{"status":"active"},"5e515449-c041-47d1-8580-7b08b0396a00":{"status":"disabled"},"4a443404-7088-4a82-a75c-d213b79e34e0":{"status":"active"}}}</Attribute>
+    <Attribute name="active_list">{"publishedUtc":"2026-12-08T14:52:52.2275128Z","licenses":{"1ae7f0b5-5cea-4f92-ab92-8b6ae7158f36":{"status":"active"},"e095704e-46f7-4c06-806f-934beb117cba":{"status":"active"},"2644c280-82cc-45db-ab23-461ef883de38":{"status":"active"},"1b64c2ad-f465-4703-8bfe-5f1f33dd3c5a":{"status":"active","offlineHours":240,"expiresUtc":"2027-05-19T00:00:00Z"},"d19cecca-db52-4b8d-90da-ae8e39353d6d":{"status":"disabled"},"f854ab7e-0853-40be-96a2-3c50132ec0d3":{"status":"active"},"a4ef1e4a-b586-4b54-8c5e-606166a0d879":{"status":"active"},"e1ee608f-4cc7-4224-b4ef-3c5ebd8b7baa":{"status":"active"},"5e515449-c041-47d1-8580-7b08b0396a00":{"status":"disabled"},"4a443404-7088-4a82-a75c-d213b79e34e0":{"status":"active"}}}</Attribute>
   </LicenseAttributes>
-  <Signature>MEUCIDgIKwpbVgMSnA4pYt6ztsHFfbvoYIxznv3IwHX/yYZdAiEA8b2R8vjNSfgDV+OlSMRx1iyqC2GWfxNPYQSwq9ymb1o=</Signature>
+  <Signature>MEQCID2SS0nVgVjrToTtBCzSXEQ505aaG38GGU3PooLLdDs2AiBcA9xWbgHp3ItjLivOWWrI1Rncr24Ekuyt30w0mM1NJw==</Signature>
 </License>
